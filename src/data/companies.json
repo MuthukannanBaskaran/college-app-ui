@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "company": "Nike",
+    "slogan": "Just Do It"
+  },
+  {
+    "id": 2,
+    "company": "Apple",
+    "slogan": "Think Different"
+  },
+  {
+    "id": 3,
+    "company": "McDonald's",
+    "slogan": "I'm Lovin' It"
+  },
+  {
+    "id": 4,
+    "company": "KFC",
+    "slogan": "It's Finger Lickin' Good"
+  },
+  {
+    "id": 5,
+    "company": "Adidas",
+    "slogan": "Impossible Is Nothing"
+  },
+  {
+    "id": 6,
+    "company": "BMW",
+    "slogan": "The Ultimate Driving Machine"
+  },
+  {
+    "id": 7,
+    "company": "L'Oréal",
+    "slogan": "Because You're Worth It"
+  },
+  {
+    "id": 8,
+    "company": "Coca-Cola",
+    "slogan": "Real Magic"
+  },
+  {
+    "id": 9,
+    "company": "Pepsi",
+    "slogan": "That's What I Like"
+  },
+  {
+    "id": 10,
+    "company": "Samsung",
+    "slogan": "Do What You Can't"
+  },
+  {
+    "id": 11,
+    "company": "Nokia",
+    "slogan": "Connecting People"
+  },
+  {
+    "id": 12,
+    "company": "Disney",
+    "slogan": "The Happiest Place on Earth"
+  },
+  {
+    "id": 13,
+    "company": "Toyota",
+    "slogan": "Let's Go Places"
+  },
+  {
+    "id": 14,
+    "company": "Amazon",
+    "slogan": "Work Hard. Have Fun. Make History."
+  },
+  {
+    "id": 15,
+    "company": "Microsoft",
+    "slogan": "Be What's Next"
+  },
+  {
+    "id": 16,
+    "company": "Intel",
+    "slogan": "Intel Inside"
+  },
+  {
+    "id": 17,
+    "company": "Subway",
+    "slogan": "Eat Fresh"
+  },
+  {
+    "id": 18,
+    "company": "De Beers",
+    "slogan": "A Diamond Is Forever"
+  },
+  {
+    "id": 19,
+    "company": "Mastercard",
+    "slogan": "There Are Some Things Money Can't Buy. For Everything Else, There's Mastercard."
+  },
+  {
+    "id": 20,
+    "company": "Baskin-Robbins",
+    "slogan": "31 Flavors"
+  },
+  {
+    "id": 21,
+    "company": "Google",
+    "slogan": "Do the Right Thing"
+  },
+  {
+    "id": 22,
+    "company": "IBM",
+    "slogan": "Think"
+  },
+  {
+    "id": 23,
+    "company": "Oracle",
+    "slogan": "Integrated Cloud Applications and Platform Services"
+  },
+  {
+    "id": 24,
+    "company": "HP",
+    "slogan": "Keep Reinventing"
+  },
+  {
+    "id": 25,
+    "company": "Dell",
+    "slogan": "Yours Is Here"
+  },
+  {
+    "id": 26,
+    "company": "Sony",
+    "slogan": "Be Moved"
+  },
+  {
+    "id": 27,
+    "company": "LG",
+    "slogan": "Life's Good"
+  },
+  {
+    "id": 28,
+    "company": "Canon",
+    "slogan": "Delighting You Always"
+  },
+  {
+    "id": 29,
+    "company": "Panasonic",
+    "slogan": "A Better Life, A Better World"
+  },
+  {
+    "id": 30,
+    "company": "Philips",
+    "slogan": "Innovation and You"
+  },
+  {
+    "id": 31,
+    "company": "Honda",
+    "slogan": "The Power of Dreams"
+  },
+  {
+    "id": 32,
+    "company": "Mercedes-Benz",
+    "slogan": "The Best or Nothing"
+  },
+  {
+    "id": 33,
+    "company": "Audi",
+    "slogan": "Vorsprung durch Technik"
+  },
+  {
+    "id": 34,
+    "company": "Volkswagen",
+    "slogan": "Das Auto"
+  },
+  {
+    "id": 35,
+    "company": "Ford",
+    "slogan": "Built Ford Tough"
+  },
+  {
+    "id": 36,
+    "company": "Chevrolet",
+    "slogan": "Find New Roads"
+  },
+  {
+    "id": 37,
+    "company": "Hyundai",
+    "slogan": "New Thinking. New Possibilities."
+  },
+  {
+    "id": 38,
+    "company": "Nissan",
+    "slogan": "Innovation That Excites"
+  },
+  {
+    "id": 39,
+    "company": "Volvo",
+    "slogan": "For Life"
+  },
+  {
+    "id": 40,
+    "company": "Porsche",
+    "slogan": "There Is No Substitute"
+  },
+  {
+    "id": 41,
+    "company": "Ferrari",
+    "slogan": "We Are The Competition"
+  },
+  {
+    "id": 42,
+    "company": "Lamborghini",
+    "slogan": "Expect the Unexpected"
+  },
+  {
+    "id": 43,
+    "company": "Tesla",
+    "slogan": "Accelerating the World's Transition to Sustainable Energy"
+  },
+  {
+    "id": 44,
+    "company": "Jeep",
+    "slogan": "Go Anywhere. Do Anything."
+  },
+  {
+    "id": 45,
+    "company": "Land Rover",
+    "slogan": "Above and Beyond"
+  },
+  {
+    "id": 46,
+    "company": "Dove",
+    "slogan": "Real Beauty"
+  },
+  {
+    "id": 47,
+    "company": "Nivea",
+    "slogan": "Care Beyond Skin"
+  },
+  {
+    "id": 48,
+    "company": "Gillette",
+    "slogan": "The Best a Man Can Get"
+  },
+  {
+    "id": 49,
+    "company": "Colgate",
+    "slogan": "Smile, It's Colgate"
+  },
+  {
+    "id": 50,
+    "company": "Axe",
+    "slogan": "The AXE Effect"
+  },
+  {
+    "id": 51,
+    "company": "Rexona",
+    "slogan": "It Won't Let You Down"
+  },
+  {
+    "id": 52,
+    "company": "Head & Shoulders",
+    "slogan": "You Never Get a Second Chance to Make a First Impression"
+  },
+  {
+    "id": 53,
+    "company": "Lifebuoy",
+    "slogan": "Help a Child Reach 5"
+  },
+  {
+    "id": 54,
+    "company": "Dettol",
+    "slogan": "Be 100% Sure"
+  },
+  {
+    "id": 55,
+    "company": "Tide",
+    "slogan": "If It's Got to Be Clean, It's Got to Be Tide"
+  },
+  {
+    "id": 56,
+    "company": "Ariel",
+    "slogan": "Share the Load"
+  },
+  {
+    "id": 57,
+    "company": "Red Bull",
+    "slogan": "Red Bull Gives You Wings"
+  },
+  {
+    "id": 58,
+    "company": "Sprite",
+    "slogan": "Obey Your Thirst"
+  },
+  {
+    "id": 59,
+    "company": "Fanta",
+    "slogan": "More Fanta. Less Serious."
+  },
+  {
+    "id": 60,
+    "company": "Mountain Dew",
+    "slogan": "Do the Dew"
+  },
+  {
+    "id": 61,
+    "company": "Starbucks",
+    "slogan": "To Inspire and Nurture the Human Spirit"
+  },
+  {
+    "id": 62,
+    "company": "Domino's",
+    "slogan": "Oh Yes We Did"
+  },
+  {
+    "id": 63,
+    "company": "Pizza Hut",
+    "slogan": "No One OutPizzas the Hut"
+  },
+  {
+    "id": 64,
+    "company": "Burger King",
+    "slogan": "Have It Your Way"
+  },
+  {
+    "id": 65,
+    "company": "Taco Bell",
+    "slogan": "Live Más"
+  },
+  {
+    "id": 66,
+    "company": "Walmart",
+    "slogan": "Save Money. Live Better."
+  },
+  {
+    "id": 67,
+    "company": "Target",
+    "slogan": "Expect More. Pay Less."
+  },
+  {
+    "id": 68,
+    "company": "IKEA",
+    "slogan": "The Wonderful Everyday"
+  },
+  {
+    "id": 69,
+    "company": "eBay",
+    "slogan": "The World's Online Marketplace"
+  },
+  {
+    "id": 70,
+    "company": "Etsy",
+    "slogan": "Keep Commerce Human"
+  },
+  {
+    "id": 71,
+    "company": "FedEx",
+    "slogan": "The World on Time"
+  },
+  {
+    "id": 72,
+    "company": "UPS",
+    "slogan": "What Can Brown Do for You?"
+  },
+  {
+    "id": 73,
+    "company": "DHL",
+    "slogan": "Excellence. Simply Delivered."
+  },
+  {
+    "id": 74,
+    "company": "Visa",
+    "slogan": "Everywhere You Want to Be"
+  },
+  {
+    "id": 75,
+    "company": "American Express",
+    "slogan": "Don't Leave Home Without It"
+  },
+  {
+    "id": 76,
+    "company": "HSBC",
+    "slogan": "The World's Local Bank"
+  },
+  {
+    "id": 77,
+    "company": "Standard Chartered",
+    "slogan": "Here for Good"
+  },
+  {
+    "id": 78,
+    "company": "ICICI Bank",
+    "slogan": "Hum Hai Na"
+  },
+  {
+    "id": 79,
+    "company": "HDFC Bank",
+    "slogan": "We Understand Your World"
+  },
+  {
+    "id": 80,
+    "company": "State Bank of India",
+    "slogan": "The Banker to Every Indian"
+  },
+  {
+    "id": 81,
+    "company": "Airtel",
+    "slogan": "Express Yourself"
+  },
+  {
+    "id": 82,
+    "company": "Jio",
+    "slogan": "Digital Life"
+  },
+  {
+    "id": 83,
+    "company": "Vodafone",
+    "slogan": "Power to You"
+  },
+  {
+    "id": 84,
+    "company": "Tata Motors",
+    "slogan": "Connecting Aspirations"
+  },
+  {
+    "id": 85,
+    "company": "Mahindra",
+    "slogan": "Rise"
+  },
+  {
+    "id": 86,
+    "company": "Tata Consultancy Services",
+    "slogan": "Building on Belief"
+  },
+  {
+    "id": 87,
+    "company": "Infosys",
+    "slogan": "Navigate Your Next"
+  },
+  {
+    "id": 88,
+    "company": "Wipro",
+    "slogan": "Spirit of Wipro"
+  },
+  {
+    "id": 89,
+    "company": "Reliance Industries",
+    "slogan": "Growth Is Life"
+  },
+  {
+    "id": 90,
+    "company": "Adani Group",
+    "slogan": "Growth with Goodness"
+  },
+  {
+    "id": 91,
+    "company": "Amul",
+    "slogan": "The Taste of India"
+  },
+  {
+    "id": 92,
+    "company": "Asian Paints",
+    "slogan": "Har Ghar Kuch Kehta Hai"
+  },
+  {
+    "id": 93,
+    "company": "Havells",
+    "slogan": "Wires That Don't Catch Fire"
+  },
+  {
+    "id": 94,
+    "company": "Bajaj",
+    "slogan": "The World's Favourite Indian"
+  },
+  {
+    "id": 95,
+    "company": "Hero MotoCorp",
+    "slogan": "Hum Mein Hai Hero"
+  },
+  {
+    "id": 96,
+    "company": "Britannia",
+    "slogan": "Eat Healthy. Think Better."
+  },
+  {
+    "id": 97,
+    "company": "Parle",
+    "slogan": "G Maane Genius"
+  },
+  {
+    "id": 98,
+    "company": "Fevicol",
+    "slogan": "The Ultimate Adhesive"
+  },
+  {
+    "id": 99,
+    "company": "Raymond",
+    "slogan": "The Complete Man"
+  },
+  {
+    "id": 100,
+    "company": "LIC",
+    "slogan": "Zindagi Ke Saath Bhi, Zindagi Ke Baad Bhi"
+  }
+]

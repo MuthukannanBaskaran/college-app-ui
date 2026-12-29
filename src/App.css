@@ -1,0 +1,8 @@
+.appHeading {
+  text-align: center;
+  padding: 0.25px;
+  border: 0.125rem dashed darkblue;
+  margin: 0.5rem;
+  border-radius: 0.5rem;
+  color: darkblue;
+}

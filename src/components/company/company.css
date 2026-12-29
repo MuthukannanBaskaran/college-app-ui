@@ -1,0 +1,34 @@
+.divCompanyData {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.5fr 1.5fr 2fr 1fr;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 1.5rem;
+}
+
+.divCompanyId {
+  color: red;
+  text-align: center;
+}
+
+.divCompanyName {
+  color: blue;
+}
+
+.divCompanySlogan {
+  color: green;
+}
+
+.clickButton {
+  width: 100%;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  background-color: springgreen;
+  font-weight: bold;
+}
+
+.divButton {
+  width: 100%;
+}
