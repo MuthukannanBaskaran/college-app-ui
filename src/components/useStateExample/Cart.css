@@ -25,13 +25,13 @@
 .btn-delete,
 .btn-delete-all,
 .btn-reset {
-  width: 10rem;
-  height: 3rem;
+  width: 12rem;
   border: 0.25rem solid green;
   background-color: darkgray;
   margin: 0.25rem;
   border-radius: 1rem;
   font-size: 2rem;
+  padding: 0.5rem;
 }
 
 .productCard p {

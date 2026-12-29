@@ -20,7 +20,7 @@
     "productName": "Amazfit T-Rex Pro",
     "manufacturer": "Amazfit",
     "productYear": 2021,
-    "price": 5999,
+    "price": 12999,
     "isDeleted": false
   },
   {
@@ -28,7 +28,7 @@
     "productName": "Tribit StormBox Mini+",
     "manufacturer": "Tribit",
     "productYear": 2025,
-    "price": 3800,
+    "price": 2499,
     "isDeleted": false
   },
   {
@@ -36,7 +36,7 @@
     "productName": "Tribit PocketGo",
     "manufacturer": "Tribit",
     "productYear": 2025,
-    "price": 2900,
+    "price": 2249,
     "isDeleted": false
   },
   {
@@ -44,7 +44,7 @@
     "productName": "realme 13 Pro+ 5G",
     "manufacturer": "realme",
     "productYear": 2024,
-    "price": 32999,
+    "price": 27999,
     "isDeleted": false
   },
   {
@@ -60,7 +60,7 @@
     "productName": "Trigger Roar 12",
     "manufacturer": "Trigger",
     "productYear": 2026,
-    "price": 1099,
+    "price": 799,
     "isDeleted": false
   }
 ]
