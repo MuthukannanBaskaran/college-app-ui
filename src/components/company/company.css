@@ -1,3 +1,10 @@
+.divCompanies {
+  border: 0.25rem solid aqua;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  margin: 0.5rem;
+}
+
 .divCompanyData {
   width: 100%;
   display: grid;
@@ -22,7 +29,7 @@
 }
 
 .clickButton {
-  width: 100%;
+  width: 75%;
   height: 2.5rem;
   border-radius: 0.5rem;
   background-color: springgreen;

@@ -1,8 +1,17 @@
+.divHide {
+  display: none;
+}
+
+.divShow {
+  display: block;
+}
+
 .appHeading {
   text-align: center;
   padding: 0.25px;
   border: 0.125rem dashed darkblue;
   margin: 0.5rem;
+  padding: 0.25rem;
   border-radius: 0.5rem;
   color: darkblue;
 }

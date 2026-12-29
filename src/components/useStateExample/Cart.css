@@ -1,0 +1,39 @@
+.productCards {
+  border: 0.5rem solid blue;
+  border-radius: 1rem;
+  padding: 0.5 rem;
+  margin: 0.5rem;
+  text-align: center;
+}
+
+.productCard {
+  display: flex;
+  gap: 1rem;
+  margin: 0.5rem;
+  padding: 0.25rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.divButtons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-delete,
+.btn-delete-all,
+.btn-reset {
+  width: 10rem;
+  height: 3rem;
+  border: 0.25rem solid green;
+  background-color: darkgray;
+  margin: 0.25rem;
+  border-radius: 1rem;
+  font-size: 2rem;
+}
+
+.productCard p {
+  font-size: 2rem;
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1001,
+    "productName": "HAMMER Drop Sunrise",
+    "manufacturer": "HAMMER",
+    "productYear": 2026,
+    "price": 599,
+    "isDeleted": false
+  },
+  {
+    "id": 1002,
+    "productName": "Portronics Sono Ultra 20W",
+    "manufacturer": "Portronics",
+    "productYear": 2026,
+    "price": 1499,
+    "isDeleted": false
+  },
+  {
+    "id": 1003,
+    "productName": "Amazfit T-Rex Pro",
+    "manufacturer": "Amazfit",
+    "productYear": 2021,
+    "price": 5999,
+    "isDeleted": false
+  },
+  {
+    "id": 1004,
+    "productName": "Tribit StormBox Mini+",
+    "manufacturer": "Tribit",
+    "productYear": 2025,
+    "price": 3800,
+    "isDeleted": false
+  },
+  {
+    "id": 1005,
+    "productName": "Tribit PocketGo",
+    "manufacturer": "Tribit",
+    "productYear": 2025,
+    "price": 2900,
+    "isDeleted": false
+  },
+  {
+    "id": 1006,
+    "productName": "realme 13 Pro+ 5G",
+    "manufacturer": "realme",
+    "productYear": 2024,
+    "price": 32999,
+    "isDeleted": false
+  },
+  {
+    "id": 1007,
+    "productName": "realme 10 Pro 5G",
+    "manufacturer": "realme",
+    "productYear": 2022,
+    "price": 19999,
+    "isDeleted": false
+  },
+  {
+    "id": 1008,
+    "productName": "Trigger Roar 12",
+    "manufacturer": "Trigger",
+    "productYear": 2026,
+    "price": 1099,
+    "isDeleted": false
+  }
+]

@@ -1,0 +1,80 @@
+.counterContainer {
+  max-width: 35rem;
+  margin: 1.5rem auto;
+  padding: 0.5rem;
+  text-align: center;
+  background-color: bisque;
+  border: 0.25rem solid aqua;
+  border-radius: 0.5rem;
+}
+
+.counterHeading {
+  font-size: 2.5rem;
+  color: green;
+}
+
+.counterDisplay {
+  max-width: 25rem;
+  margin: auto;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #334155;
+  background-color: white;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 0.25rem solid gray;
+}
+
+.counterButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1rem;
+}
+
+.counterButtons button {
+  min-width: 7rem;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: antiquewhite;
+}
+
+.btnIncrement {
+  background-color: rgba(0, 128, 0, 0.75);
+}
+
+.btnIncrement:hover {
+  background-color: green;
+}
+
+.btnIncrement:active {
+  background-color: darkgreen;
+}
+
+.btnDecrement {
+  background-color: red;
+}
+
+.btnDecrement:hover {
+  background-color: rgba(128, 0, 0, 0.75);
+}
+.btnDecrement:active {
+  background-color: darkred;
+}
+
+.btnReset {
+  background-color: blue;
+}
+
+.btnReset:hover {
+  background-color: rgba(0, 0, 128, 0.75);
+}
+
+.btnReset:active {
+  background-color: darkblue;
+}
