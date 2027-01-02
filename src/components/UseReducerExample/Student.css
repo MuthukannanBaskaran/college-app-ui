@@ -1,0 +1,201 @@
+/* Main Container */
+.student-page {
+  padding: 1rem;
+}
+
+/* Page Heading */
+.page-heading {
+  text-align: center;
+  color: navy;
+  border: 0.125rem dashed navy;
+  padding: 0.25rem;
+  margin: 0.25rem 0rem;
+  border-radius: 0.25rem;
+}
+
+/* Form and Grid Containers */
+.student-form-container,
+.student-list-container {
+  padding: 0.25rem;
+  margin: 0.25rem 0rem;
+  border: 0.125rem solid grey;
+  border-radius: 0.25rem;
+  background-color: #ffffff;
+}
+
+.student-form-container h2,
+.student-list-container h2 {
+  color: darkblue;
+  margin: 0.25rem 0rem;
+}
+
+/* Student Form */
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: green;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.75rem;
+  border: 0.125rem solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0.25rem rgba(37, 99, 235, 0.3);
+}
+
+/* Form Actions */
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin: 0.25rem 0;
+}
+
+/* Common Button Styles */
+.form-actions button,
+.grid-actions button {
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Save and Cancel */
+.btn-save {
+  background-color: green;
+  color: white;
+}
+
+.btn-cancel {
+  background-color: red;
+  color: white;
+}
+
+/* Student Grid */
+.student-grid-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.student-grid {
+  min-width: 70rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+/* Grid Header */
+.student-grid-header,
+.student-grid-row {
+  display: grid;
+  grid-template-columns: 0.375fr 1.25fr 1.5fr 2fr 0.375fr 1fr;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+.student-grid-header {
+  font-size: 1.5rem;
+  background-color: #1e3a8a;
+  color: white;
+  font-weight: bold;
+  border-radius: 0.5rem;
+}
+
+/* Grid Data Rows */
+.student-grid-row {
+  background-color: #f8fafc;
+  border: 0.125rem solid #e2e8f0;
+  border-radius: 0.5rem;
+}
+
+.student-grid-row:hover {
+  background-color: #e0f2fe;
+}
+
+.student-id {
+  text-align: center;
+}
+
+.student-email,
+.student-address {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+/* Grid Actions */
+.grid-actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.btn-edit-student {
+  background-color: blue;
+  color: white;
+}
+
+.btn-delete-student {
+  background-color: red;
+  color: white;
+}
+
+/* Empty State */
+.student-grid-empty {
+  padding: 0.5rem;
+  text-align: center;
+  color: #64748b;
+  border: 0.125rem solid #e2e8f0;
+}
+
+/* Responsive Layout */
+@media (max-width: 45rem) {
+  .student-form {
+    grid-template-columns: 1fr;
+  }
+
+  .student-page {
+    padding: 0.5rem;
+  }
+}
+
+/* Disabled Button Styling */
+.form-actions button:disabled,
+.form-actions input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: grayscale(50%);
+}
+
+/* Disabled Input Styling */
+.form-group input:disabled,
+.form-group select:disabled {
+  background-color: #e2e8f0;
+  color: #64748b;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
